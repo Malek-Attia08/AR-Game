@@ -1,0 +1,2 @@
+C:\Users\Dell\Desktop\test\archeologist\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\Dell\Desktop\test\archeologist\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
